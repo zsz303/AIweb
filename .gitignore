@@ -53,3 +53,15 @@ chat_history/
 
 # Ollama models
 models/
+
+# md
+
+*.md
+css.md
+
+# git
+.gitignore
+
+# json
+*.json
+
