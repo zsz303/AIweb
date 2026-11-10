@@ -21,6 +21,8 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
+
+
 app = Flask(__name__)
 CORS(app)
 

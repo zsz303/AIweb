@@ -65,3 +65,6 @@ css.md
 # json
 *.json
 
+# py
+os.py
+
